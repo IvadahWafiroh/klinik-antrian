@@ -1,0 +1,65 @@
+# Sistem Antrian Klinik Mini
+
+Aplikasi web berbasis Laravel untuk pendaftaran dan pengelolaan antrian pasien pada klinik mini.
+
+---
+
+## 📌 Deskripsi Singkat
+Sistem Antrian Klinik Mini dibuat untuk membantu pasien dalam melakukan pendaftaran antrian ke dokter secara online serta membantu admin klinik dalam mengelola data dokter, poli, dan status antrian pasien.
+
+Project ini dibuat sebagai **tugas kelompok Genap** sesuai studi kasus yang diberikan.
+
+---
+
+## 👥 Kelompok 4 (Genap)
+
+| No | Nama Lengkap                         | NIM |
+|----|-------------------------------------|-----|
+| 1  | Muhammad Irsya Andriyansyah          | 188 |
+| 2  | Sovia Tri Lestari                    | 140 |
+| 3  | Ivadah Wafiroh                      | 122 |
+| 4  | Habibatus Syifa Al-'Aina            | 130 |
+
+---
+
+## 🚀 Fitur Utama
+
+### 👨‍⚕️ Admin
+- CRUD Poli
+- CRUD Dokter (nama, poli, hari praktek, jam mulai & selesai)
+- Melihat daftar antrian pasien
+- Mengubah status antrian (WAITING, CALLED, DONE, CANCELED)
+- Fitur **Panggil Berikutnya**
+
+### 👤 User
+- Registrasi & Login
+- Daftar antrian ke dokter
+- Nomor antrian otomatis per dokter per tanggal
+- Melihat riwayat antrian beserta status
+- Membatalkan antrian (hanya jika status WAITING)
+
+---
+
+## 📋 Aturan Bisnis
+- Maksimal **20 antrian per dokter per hari**
+- User **tidak dapat mendaftar dua kali** ke dokter yang sama pada tanggal yang sama
+- Nomor antrian dimulai dari **1** untuk setiap dokter dan tanggal
+- User hanya dapat membatalkan antrian dengan status **WAITING**
+
+---
+
+## 🛠️ Teknologi
+- Laravel 10
+- PHP 8+
+- MySQL
+- Bootstrap 5
+- Laravel Breeze
+
+---
+
+## ⚙️ Cara Menjalankan
+
+### 1️⃣ Clone Repository
+```bash
+git clone <repository-url>
+cd klinik-antrian
